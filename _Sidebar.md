@@ -4,6 +4,6 @@
 
 [Basic Commands](basic-commands)
 
-What's Inside
+[What's Inside](project-files)
 
 Configuration
