@@ -1,3 +1,5 @@
+## Vagrant Commands
+The following commands can be run from the command line in the main directory that contains the Vagrantfile.
 - ````vagrant up````
 
 This command starts up the VM
