@@ -1,6 +1,6 @@
 [Home](home)
 
-Getting Started
+[Getting Started](getting-started)
 
 [Basic Commands](basic-commands)
 
