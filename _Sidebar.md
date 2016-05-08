@@ -2,7 +2,7 @@
 
 Getting Started
 
-Basic Commands
+[Basic Commands](basic-commands)
 
 What's Inside
 
